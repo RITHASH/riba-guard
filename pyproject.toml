@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riba-guard"
+version = "0.1.0"
+description = "Riba (riba-guard): training-free runtime failure detection, closed-loop 6-DOF recovery, Tier-2 Safe Halt, and failure flywheel for Vision-Language-Action policies."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.urls]
+Homepage = "https://github.com/RITHASH/riba-guard"
+Repository = "https://github.com/RITHASH/riba-guard"
+
+[project.optional-dependencies]
+video = [
+    "av>=12.0",
+    "opencv-python>=4.8",
+]
+lerobot = [
+    "torch>=2.2",
+    "lerobot>=0.6.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["riba_guard*"]

@@ -1,0 +1,164 @@
+{
+  "video": "outputs/demo/riba_guard_launch_demo.mp4",
+  "clips": [
+    {
+      "clip_idx": 1,
+      "tag": "llmd_rescue",
+      "task_id": 1,
+      "init_state_id": 1,
+      "base_success": false,
+      "guarded_success": true,
+      "guarded_halted": false,
+      "guarded_steps": 419,
+      "events": [
+        {
+          "retry_idx": 1,
+          "trigger_step": 128,
+          "reason": "LLMD",
+          "mode": "EMPTY_RETREAT",
+          "holding_object": false,
+          "start_step": 128,
+          "end_step": 160,
+          "trigger_eef": [
+            0.1969,
+            -0.17,
+            0.5746
+          ],
+          "target_lift_z": 0.7146,
+          "target_retreat_xy": [
+            -0.0829,
+            -0.0395
+          ],
+          "wrist_deg_before": 20.9,
+          "wrist_deg_after": 0.4
+        }
+      ],
+      "clip_path": "outputs/demo/clips/launch_clip_1_task1_ep1_llmd_rescue.mp4",
+      "frame_shape": [
+        580,
+        720,
+        3
+      ]
+    },
+    {
+      "clip_idx": 2,
+      "tag": "stall_rescue",
+      "task_id": 4,
+      "init_state_id": 0,
+      "base_success": false,
+      "guarded_success": true,
+      "guarded_halted": false,
+      "guarded_steps": 451,
+      "events": [
+        {
+          "retry_idx": 1,
+          "trigger_step": 248,
+          "reason": "Stall",
+          "mode": "HOLD_LIFT_RETREAT",
+          "holding_object": true,
+          "start_step": 248,
+          "end_step": 274,
+          "trigger_eef": [
+            0.0611,
+            -0.2437,
+            0.5236
+          ],
+          "target_lift_z": 0.6636,
+          "target_retreat_xy": [
+            -0.0454,
+            -0.1399
+          ],
+          "wrist_deg_before": 34.3,
+          "wrist_deg_after": 0.7
+        }
+      ],
+      "clip_path": "outputs/demo/clips/launch_clip_2_task4_ep0_stall_rescue.mp4",
+      "frame_shape": [
+        580,
+        720,
+        3
+      ]
+    },
+    {
+      "clip_idx": 3,
+      "tag": "tier2_safe_halt",
+      "task_id": 3,
+      "init_state_id": 0,
+      "base_success": false,
+      "guarded_success": false,
+      "guarded_halted": true,
+      "guarded_steps": 434,
+      "events": [
+        {
+          "retry_idx": 1,
+          "trigger_step": 168,
+          "reason": "ACC",
+          "mode": "EMPTY_RETREAT",
+          "holding_object": false,
+          "start_step": 168,
+          "end_step": 200,
+          "trigger_eef": [
+            -0.0348,
+            0.1313,
+            0.9973
+          ],
+          "target_lift_z": 1.1373,
+          "target_retreat_xy": [
+            -0.1796,
+            -0.0616
+          ],
+          "wrist_deg_before": 75.5,
+          "wrist_deg_after": 3.7
+        },
+        {
+          "retry_idx": 2,
+          "trigger_step": 300,
+          "reason": "LLMD",
+          "mode": "EMPTY_RETREAT",
+          "holding_object": false,
+          "start_step": 300,
+          "end_step": 321,
+          "trigger_eef": [
+            -0.1615,
+            -0.0354,
+            0.9149
+          ],
+          "target_lift_z": 1.0549,
+          "target_retreat_xy": [
+            -0.1892,
+            0.0602
+          ],
+          "wrist_deg_before": 36.7,
+          "wrist_deg_after": 0.2
+        },
+        {
+          "retry_idx": 3,
+          "trigger_step": 421,
+          "reason": "LLMD",
+          "mode": "SAFE_HALT",
+          "holding_object": false,
+          "start_step": 421,
+          "end_step": 433,
+          "trigger_eef": [
+            -0.0745,
+            0.1229,
+            0.9855
+          ],
+          "target_lift_z": 1.1255,
+          "target_retreat_xy": [
+            -0.0745,
+            0.1229
+          ],
+          "wrist_deg_before": 27.9,
+          "wrist_deg_after": 1.0
+        }
+      ],
+      "clip_path": "outputs/demo/clips/launch_clip_3_task3_ep0_tier2_safe_halt.mp4",
+      "frame_shape": [
+        580,
+        720,
+        3
+      ]
+    }
+  ]
+}
